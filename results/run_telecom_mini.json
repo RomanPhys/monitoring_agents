@@ -1,0 +1,12 @@
+{
+  "dataset": "telecom",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "n": 37166,
+  "width": 384,
+  "tokens": 3346348,
+  "elapsed": 696.9,
+  "dtype": "bf16",
+  "input_hash": "4d34c56440c7ab753807241eda68f6670242939355727ead2a175fa8c046cfa6",
+  "feature_hash": "b72f6c832ebcc6335be37712dc26c80816d99258ff9f7b540097ec2a6738b487"
+}

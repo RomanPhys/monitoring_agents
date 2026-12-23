@@ -1,0 +1,12 @@
+{
+  "dataset": "drift",
+  "model": "EleutherAI/pythia-160m",
+  "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "n": 2947,
+  "width": 768,
+  "tokens": 232787,
+  "elapsed": 120.67,
+  "dtype": "bf16",
+  "input_hash": "c39e5a961a7ad3b5d7cc223d2957488249f56042f9cf7fce51f3992c818f0ffa",
+  "feature_hash": "00845506e8078fbcf45b66622c38052a0aaec02520eef33194d33daceeab798d"
+}

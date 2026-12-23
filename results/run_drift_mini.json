@@ -1,0 +1,12 @@
+{
+  "dataset": "drift",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "n": 2947,
+  "width": 384,
+  "tokens": 244723,
+  "elapsed": 33.18,
+  "dtype": "bf16",
+  "input_hash": "c39e5a961a7ad3b5d7cc223d2957488249f56042f9cf7fce51f3992c818f0ffa",
+  "feature_hash": "80645717a6369976c0b5b17b662f2d48f55abb859c3423851b280f09d7031c9f"
+}

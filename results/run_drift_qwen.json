@@ -1,0 +1,12 @@
+{
+  "dataset": "drift",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "n": 2947,
+  "width": 896,
+  "tokens": 206455,
+  "elapsed": 833.87,
+  "dtype": "bf16",
+  "input_hash": "c39e5a961a7ad3b5d7cc223d2957488249f56042f9cf7fce51f3992c818f0ffa",
+  "feature_hash": "42ebd6665c2bbc83f6cb82949ed118e7c59d206892478d3ff613623a3502e680"
+}

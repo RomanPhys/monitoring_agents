@@ -1,0 +1,12 @@
+{
+  "dataset": "process",
+  "model": "BAAI/bge-small-en-v1.5",
+  "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "n": 8509,
+  "width": 384,
+  "tokens": 721467,
+  "elapsed": 529.59,
+  "dtype": "bf16",
+  "input_hash": "446c9bb31b4e55559c03fb21e76d85d494eb33cd596be2c963b3f2636b33a166",
+  "feature_hash": "73cef2a818c5bfbf5f9e9bbb781103282d7f0a245699f2001e76f26d3e2b51ff"
+}

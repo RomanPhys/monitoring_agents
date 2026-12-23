@@ -1,0 +1,12 @@
+{
+  "dataset": "drift",
+  "model": "BAAI/bge-small-en-v1.5",
+  "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "n": 2947,
+  "width": 384,
+  "tokens": 244723,
+  "elapsed": 122.36,
+  "dtype": "bf16",
+  "input_hash": "c39e5a961a7ad3b5d7cc223d2957488249f56042f9cf7fce51f3992c818f0ffa",
+  "feature_hash": "39459ad864be0c494b060d2fa845472bc92196425e04b47dc27ec8fe4bbdd784"
+}

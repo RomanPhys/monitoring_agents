@@ -1,0 +1,12 @@
+{
+  "dataset": "safety",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "n": 3635,
+  "width": 384,
+  "tokens": 280280,
+  "elapsed": 31.77,
+  "dtype": "bf16",
+  "input_hash": "a392664704e3455fb13c8a695a56a1605af2e370b2b80c8ac6ca25a8c07ed732",
+  "feature_hash": "198a957bd82f93b8e7f69b3b1d3855319f7a0739fb831489e57b23134ebc0475"
+}
